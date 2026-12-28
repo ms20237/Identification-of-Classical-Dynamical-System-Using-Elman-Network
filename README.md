@@ -110,10 +110,14 @@ Test MSE, as shown in the figures in `plots/`:
 Results differ between versions partly because each library generates different initial weights, so this table is not a ranking of the frameworks.
 
 ### NumPy
-![NumPy results](./plots/elman_numpy.png)
+<img src="./plots/elman_numpy.png" alt="NumPy results" width="600">
 
 ### PyTorch
-![PyTorch results](./plots/elman_pytorch.png)
+<img src="./plots/elman_pytorch.png" alt="PyTorch results" width="600">
 
 ### TensorFlow
-![TensorFlow results](./plots/elman_tensorflow.png)
+<img src="./plots/elman_tensorflow.png" alt="TensorFlow results" width="600">
+
+## License
+
+This project is licensed under the [MIT License](https://choosealicense.com/licenses/mit/).  
